@@ -1,10 +1,14 @@
 {
   "id": "IC-001",
-  "title": "Appropriate Interface SA: Menus",
-  "author": "Joseph Brigante",
-  "about": "Loading screens, menus, fonts, minigames and the intro videos in HD; what it lacks, your game's own made sharp by Apple's super-resolution.",
+  "title": "Appropriate Interface SA",
+  "author": "Joseph Brigante (Mr. Montana)",
+  "about": "HD HUD, loading screens, intro FMVs, fonts, frontend textures, map and radar, and SCM textures, all minigames and racing maps included.",
   "link": "https://libertycity.net/files/file243252.html",
-  "pack": "interface_menus",
-  "key": "NoPackInterfaceMenus",
+  "download": {
+    "cache": "appropriate-interface-sa",
+    "match": "appropriate.?interface"
+  },
+  "pack": "interface",
+  "key": "NoPackInterface",
   "default": true
 }
