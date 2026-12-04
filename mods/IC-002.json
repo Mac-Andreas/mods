@@ -1,0 +1,10 @@
+{
+  "id": "IC-002",
+  "title": "Appropriate Interface SA: HUD",
+  "author": "Joseph Brigante",
+  "about": "The HUD's and the radar's icons and the weapon icons in HD.",
+  "link": "https://libertycity.net/files/file243252.html",
+  "pack": "interface_hud",
+  "key": "NoPackInterfaceHud",
+  "default": true
+}

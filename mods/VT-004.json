@@ -1,0 +1,12 @@
+{
+  "id": "VT-004",
+  "title": "UFO Photos (Xbox) + Fixes",
+  "author": "Pylasen",
+  "about": "The Lil' Probe Inn's UFO photos from the Xbox version, in frames that fit.",
+  "link": "https://libertycity.net/files/file183582.html",
+  "download": {
+    "cache": "ufo-photos-xbox",
+    "match": "ufo.?photos"
+  },
+  "pack": "ufophotos"
+}

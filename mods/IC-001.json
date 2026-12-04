@@ -1,0 +1,10 @@
+{
+  "id": "IC-001",
+  "title": "Appropriate Interface SA: Menus",
+  "author": "Joseph Brigante",
+  "about": "Loading screens, menus, fonts, minigames and the intro videos in HD; what it lacks, your game's own made sharp by Apple's super-resolution.",
+  "link": "https://libertycity.net/files/file243252.html",
+  "pack": "interface_menus",
+  "key": "NoPackInterfaceMenus",
+  "default": true
+}

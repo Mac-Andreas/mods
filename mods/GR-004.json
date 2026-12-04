@@ -1,0 +1,14 @@
+{
+  "id": "GR-004",
+  "title": "Surrender",
+  "author": "Artem.1.9.9.6",
+  "version": "v1.1",
+  "about": "Put your hands up to the police, as in the later games.",
+  "link": "https://libertycity.net/files/file203320.html",
+  "missing": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-surrender",
+    "match": "surrender"
+  },
+  "pack": "surrender"
+}

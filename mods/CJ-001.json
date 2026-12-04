@@ -1,0 +1,12 @@
+{
+  "id": "CJ-001",
+  "title": "Retextured CJ",
+  "author": "Ezekiel and Vitor Mellado",
+  "about": "CJ character retextured.",
+  "link": "https://libertycity.net/files/file125963.html",
+  "download": {
+    "cache": "remastered-cj-insanity",
+    "match": "remastered.?cj|insanity.?cj"
+  },
+  "pack": "cjremastered"
+}
