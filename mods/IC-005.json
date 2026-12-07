@@ -1,0 +1,14 @@
+{
+  "id": "IC-005",
+  "title": "TrueMenu",
+  "author": "BandemicGTA",
+  "version": "v1.2",
+  "added": "2026-12-05",
+  "about": "New title, pause and save menus: a bigger map, save previews, autosave, a 100% checklist, CJ in 3D on the stats screen.",
+  "link": "https://libertycity.net/files/gta-san-andreas/247384-truemenu-a-modern-sa-menu.html",
+  "missing": "Not installable yet: it draws its text with Windows fonts (GDI glyph outlines) and its save previews with Windows Imaging Component, which MacAndreas doesn't have, and it replaces the menus MacAndreas's own quit, pause and translated text use.",
+  "download": {
+    "cache": "truemenu",
+    "match": "true.?menu"
+  }
+}

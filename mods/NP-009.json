@@ -2,12 +2,14 @@
   "id": "NP-009",
   "title": "Busy Pedestrians: Peds Events Project",
   "author": "Artem.1.9.9.6",
+  "added": "2026-12-04",
   "about": "People busy around the city: shops closing at night, cooks, the LV drive-in.",
   "link": "https://libertycity.net/files/file199982.html",
-  "status": "Needs NewOpcodes and its own folders as Modloader lays them out: not installed yet.",
+  "status": "Not yet tried in game. Runs on CLEO with CLEO+ (both come with it).",
   "download": {
     "cache": "busy-pedestrians",
     "match": "busy.?pedestrians|peds.?events"
   },
-  "pack": "busypeds"
+  "pack": "busypeds",
+  "key": "PackBusyPeds"
 }

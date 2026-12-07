@@ -6,7 +6,7 @@ import re
 import sys
 
 PREFIXES = {'VT', 'IC', 'AU', 'CJ', 'VE', 'NP', 'WO', 'QL', 'GR', 'CE', 'AS'}
-FIELDS = {'id', 'title', 'author', 'version', 'about', 'link', 'link2', 'status', 'missing',
+FIELDS = {'id', 'title', 'author', 'version', 'added', 'about', 'link', 'link2', 'status', 'missing',
           'download', 'pack', 'key', 'default', 'env', 'parent', 'follow'}
 TEXT = FIELDS - {'download', 'default'}
 
@@ -39,6 +39,8 @@ for name in sorted(os.listdir(here)):
             problems.append(f'{path}: unknown field "{k}"')
         elif k in TEXT and not isinstance(v, str):
             problems.append(f'{path}: "{k}" is not text')
+    if 'added' in m and not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(m['added'])):
+        problems.append(f'{path}: "added" is not a date as 2026-12-05')
     if 'default' in m and not isinstance(m['default'], bool):
         problems.append(f'{path}: "default" is not true or false')
     for k in ('link', 'link2'):

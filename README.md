@@ -17,6 +17,7 @@ Add `mods/<ID>.json`:
   "title": "The mod's name",
   "author": "Its author",
   "version": "v1.0",
+  "added": "2026-12-05",
   "about": "One line on what it does.",
   "link": "https://its-download-page",
   "download": { "match": "its.?archive.?name" }
@@ -51,6 +52,7 @@ setting under it.
 |---|---|
 | `id`, `title` | Required. |
 | `author`, `version`, `about` | Shown on the mod's row. |
+| `added` | The day it was added to the list (2026-12-05): the Mods tab's Oldest and Newest sorts. |
 | `link`, `link2` | Its download pages (Get on …, then Visit on … once downloaded). |
 | `status` | An orange line under the mod, for example "Being tested in the game." |
 | `missing` | Why it can't be used yet: its switch stays off. |

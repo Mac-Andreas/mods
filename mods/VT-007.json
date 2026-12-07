@@ -1,0 +1,15 @@
+{
+  "id": "VT-007",
+  "title": "ELECTRICA Poles'N'Wires",
+  "author": "tachionic",
+  "added": "2026-12-05",
+  "about": "Every telegraph and electric pole remade in more detail, and the wires and cables across the state retextured.",
+  "link": "https://libertycity.net/files/gta-san-andreas/91392-electrica-polesnwires.html",
+  "status": "Being tested in the game.",
+  "download": {
+    "cache": "electrica-poles-n-wires",
+    "match": "electrica.?poles"
+  },
+  "pack": "electrica",
+  "key": "PackElectrica"
+}

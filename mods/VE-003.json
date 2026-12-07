@@ -2,6 +2,7 @@
   "id": "VE-003",
   "title": "VehDeform",
   "author": "ZZPuma",
+  "added": "2026-12-04",
   "about": "Vehicles deform where they are hit.",
   "link": "https://libertycity.net/files/file225219.html",
   "status": "Implementing (80% done): translated with the game, being tested in it.",

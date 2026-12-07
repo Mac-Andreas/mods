@@ -2,6 +2,11 @@
   "id": "VE-006",
   "title": "Dynamic Glass Shattering",
   "author": "its author",
+  "added": "2026-12-04",
   "about": "Vehicle windows that crack and shatter where they are hit.",
-  "missing": "Not implemented yet: a plugin, to be translated like SilentPatch."
+  "missing": "Not installable: most of its hooks copy the game's code into memory as they install, which a translated game can't run.",
+  "download": {
+    "cache": "dynamic-vehicle-glass",
+    "match": "dynamic.?(vehicle.?)?glass"
+  }
 }

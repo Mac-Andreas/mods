@@ -2,6 +2,7 @@
   "id": "VE-007",
   "title": "Wheel Detach",
   "author": "Junior_Djjr",
+  "added": "2026-12-04",
   "about": "Wheels come off in crashes.",
   "missing": "Not implemented yet: a plugin, to be translated like SilentPatch."
 }

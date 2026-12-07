@@ -2,6 +2,7 @@
   "id": "NP-005",
   "title": "Ragdoll Bullet Physics",
   "author": "Junior_Djjr",
+  "added": "2026-12-04",
   "about": "People fall as bodies do when shot.",
   "missing": "Not implemented yet: a plugin, to be translated like SilentPatch."
 }
