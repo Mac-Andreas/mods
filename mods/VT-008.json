@@ -1,0 +1,16 @@
+{
+  "id": "VT-008",
+  "title": "Proper Vehicles Retex",
+  "author": "Miguel Araújo, Jéssica Natália and Junior_Djjr",
+  "version": "v2.1",
+  "added": "2026-12-08",
+  "about": "Every vehicle's textures redone in HD, their paintjobs and the cutscenes' cars too.",
+  "link": "https://www.mixmods.com.br/2022/04/sa-sade-proper-vehicles-retex/",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "proper-vehicles-retex",
+    "match": "proper.?vehicles.?retex"
+  },
+  "pack": "vehicleretex",
+  "key": "PackVehicleRetex"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "VE-010",
+  "title": "Round Wheels for Vehicles",
+  "author": "ECLIPSE00074",
+  "added": "2026-12-08",
+  "about": "Round wheels on the cars and bikes, in the tuning garages too (not the forklift or the Sanchez).",
+  "link": "https://libertycity.net/files/gta-san-andreas/74589-round-wheels-for-vehicles.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "round-wheels-for-vehicles",
+    "match": "hqwheels|round.?wheels"
+  },
+  "pack": "roundwheels",
+  "key": "PackRoundWheels"
+}
