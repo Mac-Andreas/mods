@@ -2,7 +2,15 @@
   "id": "QL-008",
   "title": "Proper Fixes",
   "author": "Junior_Djjr and MixMods",
+  "version": "v2.1.1",
   "added": "2026-12-04",
-  "about": "Hundreds of fixes to the map, its models and their lights.",
-  "missing": "Implementing (20% done): it shares 4 map files with Open SA and 8 with DE Vegetation, merged."
+  "about": "Over 5,000 fixes to the map, its models and their lights; this edition needs RoSA and SkyGfx on.",
+  "link": "https://www.mixmods.com.br/2025/01/sa-proper-fixes/",
+  "download": {
+    "cache": "proper-fixes-rosa-evolved",
+    "match": "proper.?fixes.*rosa"
+  },
+  "pack": "properfixes",
+  "key": "PackProperFixes",
+  "parent": "PackRoSA"
 }
