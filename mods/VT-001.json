@@ -2,13 +2,14 @@
   "id": "VT-001",
   "title": "RoSA Project Evolved",
   "author": "Jéssica Natália",
+  "version": "v1.4",
   "added": "2026-12-04",
-  "about": "The city's buildings and roads remade in HD.",
+  "about": "The city, interiors and cutscenes in HD; with Remastered CJ on, its CJ is left out.",
   "link": "https://www.patreon.com/cw/jessica_natalia/posts?filters%5Btag%5D=RoSA",
   "download": {
     "cache": "rosa-project-evolved",
     "match": "^(?!.*proper.?fixes).*rosa"
   },
   "pack": "rosa",
-  "missing": "Not installable yet: MacAndreas has no install recipe for it. Its HD textures (6.4 GB) have to go into the game's own archives, with its Proper Fixes after it."
+  "key": "PackRoSA"
 }
