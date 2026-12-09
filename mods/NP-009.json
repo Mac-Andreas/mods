@@ -11,5 +11,9 @@
     "match": "busy.?pedestrians|peds.?events"
   },
   "pack": "busypeds",
-  "key": "PackBusyPeds"
+  "key": "PackBusyPeds",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

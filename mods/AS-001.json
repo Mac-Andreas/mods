@@ -12,5 +12,9 @@
     "match": "vcs.?(&|and)?.?lcs|side.?missions|update.?06.?09.?2024"
   },
   "pack": "sidemissions",
-  "key": "PackSideMissions"
+  "key": "PackSideMissions",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

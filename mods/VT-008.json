@@ -12,5 +12,8 @@
     "match": "proper.?vehicles.?retex"
   },
   "pack": "vehicleretex",
-  "key": "PackVehicleRetex"
+  "key": "PackVehicleRetex",
+  "without": [
+    "rosa"
+  ]
 }

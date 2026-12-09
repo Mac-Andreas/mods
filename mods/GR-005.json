@@ -12,5 +12,8 @@
     "match": "gang.?ride"
   },
   "pack": "gangrider",
-  "key": "PackGangRider"
+  "key": "PackGangRider",
+  "needs": [
+    "cleo"
+  ]
 }

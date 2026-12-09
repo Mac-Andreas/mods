@@ -12,5 +12,9 @@
   },
   "pack": "properfixes",
   "key": "PackProperFixes",
-  "parent": "PackRoSA"
+  "parent": "PackRoSA",
+  "needs": [
+    "rosa",
+    "skygfx"
+  ]
 }

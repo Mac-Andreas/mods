@@ -10,5 +10,9 @@
   "download": {
     "cache": "truemenu",
     "match": "true.?menu"
-  }
+  },
+  "pack": "truemenu",
+  "without": [
+    "trueclassic"
+  ]
 }

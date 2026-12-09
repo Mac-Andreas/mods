@@ -11,5 +11,9 @@
     "match": "wind.?farm"
   },
   "pack": "windfarm",
-  "key": "PackWindFarm"
+  "key": "PackWindFarm",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

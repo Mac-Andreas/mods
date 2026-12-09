@@ -11,5 +11,8 @@
     "match": "\\b90.?s.?atmosphere"
   },
   "pack": "atmos90s",
-  "key": "PackAtmos90s"
+  "key": "PackAtmos90s",
+  "needs": [
+    "vehfuncs"
+  ]
 }

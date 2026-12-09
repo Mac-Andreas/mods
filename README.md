@@ -58,4 +58,6 @@ setting under it.
 | `missing` | Why it can't be used yet: its switch stays off. |
 | `download.match` | A regular expression (case ignored) for the downloaded file's name: MacAndreas finds it in Downloads. |
 | `download.cache` | The name MacAndreas keeps the download under. |
+| `needs` | The mods it needs, by their `pack` names (`["rosa", "skygfx"]`): its row says "Needs …", and its switch stays off until they are on. CLEO and CLEO+ (`cleo`, `cleoplus`) come with the mods that need them. |
+| `without` | The mods it can't be used with, by their `pack` names: its row says "Not with …", and it is left out while one of them is on. |
 | `pack`, `key`, `default`, `env`, `parent`, `follow` | How MacAndreas installs it. Only for mods it has an install recipe for: leave them as they are. |

@@ -11,5 +11,9 @@
     "match": "car.?wash"
   },
   "pack": "carwash",
-  "key": "PackCarWash"
+  "key": "PackCarWash",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

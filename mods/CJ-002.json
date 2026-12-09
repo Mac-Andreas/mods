@@ -11,5 +11,8 @@
     "match": "ladders"
   },
   "pack": "ladders",
-  "key": "PackLadders"
+  "key": "PackLadders",
+  "needs": [
+    "cleo"
+  ]
 }

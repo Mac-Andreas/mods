@@ -11,5 +11,8 @@
     "match": "move.?head"
   },
   "pack": "movehead",
-  "key": "PackMoveHead"
+  "key": "PackMoveHead",
+  "needs": [
+    "cleo"
+  ]
 }

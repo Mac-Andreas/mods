@@ -11,5 +11,9 @@
     "match": "melee.?overhaul|combat.?improvement"
   },
   "pack": "meleeoverhaul",
-  "key": "PackMeleeOverhaul"
+  "key": "PackMeleeOverhaul",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

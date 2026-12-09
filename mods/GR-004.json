@@ -12,5 +12,9 @@
     "match": "arrest.?like.?in.?gta|arrestgtaiv"
   },
   "pack": "surrender",
-  "key": "PackSurrender"
+  "key": "PackSurrender",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

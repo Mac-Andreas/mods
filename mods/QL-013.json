@@ -11,5 +11,8 @@
     "match": "lamp.?post.?insects"
   },
   "pack": "lampinsects",
-  "key": "PackLampInsects"
+  "key": "PackLampInsects",
+  "needs": [
+    "cleo"
+  ]
 }

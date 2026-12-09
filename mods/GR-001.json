@@ -12,5 +12,9 @@
     "match": "fair.?police"
   },
   "pack": "fairpolice",
-  "key": "PackFairPolice"
+  "key": "PackFairPolice",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

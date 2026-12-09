@@ -11,5 +11,8 @@
     "match": "star.?for.?red"
   },
   "pack": "redlight",
-  "key": "PackRedLight"
+  "key": "PackRedLight",
+  "needs": [
+    "cleo"
+  ]
 }

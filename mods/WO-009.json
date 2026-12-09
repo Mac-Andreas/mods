@@ -4,11 +4,15 @@
   "author": "RevoltST; YourCreatedHell, Ezekiel_RN, SA09, Jéssica Natália, Junior_Djjr",
   "version": "v2.00",
   "added": "2026-12-05",
-  "about": "Trees, palms, desert plants and grass from BSOR Five Stars, Insanity Vegetation and V Palms, swaying in the wind. In place of Definitive Edition Vegetation.",
+  "about": "Trees, palms, desert plants and grass from three vegetation mods, swaying in the wind.",
   "link": "https://libertycity.net/files/gta-san-andreas/242353-v-vegetation-mix-with-wind-shader.html",
-  "missing": "Needs SkyGfx Extended (the wind shader: its models keep the wind in their vertex alpha, see-through without it) and Proper Fixes, which MacAndreas doesn't have yet.",
+  "missing": "Needs SkyGfx Extended, Junior_Djjr's SkyGfx, which MacAndreas doesn't have yet: the wind shader its models need (their wind is in their vertex alpha, see-through without it).",
   "download": {
     "cache": "v-vegetation-mix",
     "match": "v.?vegetation.?mix"
-  }
+  },
+  "needs": [
+    "skygfxextended",
+    "properfixes"
+  ]
 }

@@ -11,5 +11,8 @@
     "match": "cars.?on.?dirt"
   },
   "pack": "dirtroads",
-  "key": "PackDirtRoads"
+  "key": "PackDirtRoads",
+  "needs": [
+    "cleo"
+  ]
 }

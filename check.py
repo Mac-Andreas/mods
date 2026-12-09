@@ -7,8 +7,8 @@ import sys
 
 PREFIXES = {'VT', 'IC', 'AU', 'CJ', 'VE', 'NP', 'WO', 'QL', 'GR', 'CE', 'AS'}
 FIELDS = {'id', 'title', 'author', 'version', 'added', 'about', 'link', 'link2', 'status', 'missing',
-          'download', 'pack', 'key', 'default', 'env', 'parent', 'follow'}
-TEXT = FIELDS - {'download', 'default'}
+          'download', 'pack', 'key', 'default', 'env', 'parent', 'follow', 'needs', 'without'}
+TEXT = FIELDS - {'download', 'default', 'needs', 'without'}
 
 here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mods')
 problems, ids = [], {}
@@ -41,6 +41,11 @@ for name in sorted(os.listdir(here)):
             problems.append(f'{path}: "{k}" is not text')
     if 'added' in m and not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(m['added'])):
         problems.append(f'{path}: "added" is not a date as 2026-12-05')
+    for k in ('needs', 'without'):
+        v = m.get(k)
+        if v is not None and (not isinstance(v, list) or not v or
+                              not all(isinstance(p, str) and re.fullmatch(r'[a-z0-9_]+', p) for p in v)):
+            problems.append(f'{path}: "{k}" is not a list of pack names, as ["rosa", "skygfx"]')
     if 'default' in m and not isinstance(m['default'], bool):
         problems.append(f'{path}: "default" is not true or false')
     for k in ('link', 'link2'):

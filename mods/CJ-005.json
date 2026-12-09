@@ -11,5 +11,8 @@
     "match": "change.?gear"
   },
   "pack": "changegear",
-  "key": "PackChangeGear"
+  "key": "PackChangeGear",
+  "needs": [
+    "cleo"
+  ]
 }

@@ -7,10 +7,13 @@
   "about": "Wind that moves trees, plants, flags and cloth.",
   "link": "https://www.mixmods.com.br/2022/10/wind-project/",
   "link2": "https://libertycity.net/files/file182170.html",
-  "status": "Needs SkyGfx Extended (Junior_Djjr's SkyGfx): its models keep the wind in their vertex alpha, which only it reads; without it the swaying parts are see-through. Not installed yet.",
+  "missing": "Needs SkyGfx Extended, Junior_Djjr's SkyGfx, which MacAndreas doesn't have yet: its models keep the wind in their vertex alpha, see-through without it.",
   "download": {
     "cache": "wind-project",
     "match": "wind.?project|^veter[ ._-]?v?\\d"
   },
-  "pack": "wind"
+  "pack": "wind",
+  "needs": [
+    "skygfxextended"
+  ]
 }

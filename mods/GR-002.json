@@ -12,5 +12,8 @@
     "match": "rules.?mod"
   },
   "pack": "rules",
-  "key": "PackRules"
+  "key": "PackRules",
+  "needs": [
+    "cleo"
+  ]
 }

@@ -11,5 +11,8 @@
     "match": "3d.?weapon.?models|ammu.?nation|_ammun\\.zip$"
   },
   "pack": "ammuweapons",
-  "key": "PackAmmuWeapons"
+  "key": "PackAmmuWeapons",
+  "needs": [
+    "cleo"
+  ]
 }

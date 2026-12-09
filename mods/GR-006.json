@@ -11,5 +11,8 @@
     "match": "sleep.?(for|to).?save"
   },
   "pack": "sleepsave",
-  "key": "PackSleepSave"
+  "key": "PackSleepSave",
+  "needs": [
+    "cleo"
+  ]
 }

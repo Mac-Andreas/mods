@@ -11,5 +11,8 @@
     "match": "rain.?audio"
   },
   "pack": "rainaudio",
-  "key": "PackRainAudio"
+  "key": "PackRainAudio",
+  "needs": [
+    "cleo"
+  ]
 }

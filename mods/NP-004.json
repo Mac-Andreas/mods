@@ -11,5 +11,8 @@
   },
   "pack": "faces",
   "key": "NoPackFaces",
-  "default": true
+  "default": true,
+  "without": [
+    "animfix"
+  ]
 }

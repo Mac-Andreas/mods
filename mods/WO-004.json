@@ -11,5 +11,9 @@
     "match": "santa.?maria.?pier"
   },
   "pack": "pier",
-  "key": "PackPier"
+  "key": "PackPier",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ]
 }

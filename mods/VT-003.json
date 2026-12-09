@@ -8,7 +8,7 @@
   "status": "Not yet tried in game.",
   "download": {
     "cache": "hd-prop-models-collection",
-    "match": "hd.?prop.?models|^hd.?props[_.-]"
+    "match": "hd.?prop.?models|^hd.?props[_.-](?!\\d+_808144)"
   },
   "pack": "hdprops",
   "key": "PackHDProps"
