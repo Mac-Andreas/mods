@@ -11,5 +11,10 @@
   },
   "pack": "skins",
   "key": "NoPackSkins",
-  "default": true
+  "default": true,
+  "covers": [
+    "290 of the city's people as HD models with HD textures",
+    "Gangs, police, the army and passers-by",
+    "Some story characters too: Kendl, Emmet, Jizzy, Pulaski, Tenpenny, Truth"
+  ]
 }

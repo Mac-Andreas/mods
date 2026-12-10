@@ -14,5 +14,12 @@
   "key": "PackLampInsects",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "Insects flying around street lamps at night",
+    "On the game's own lampposts, wherever they stand"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

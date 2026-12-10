@@ -11,5 +11,15 @@
   },
   "pack": "ginput",
   "key": "NoPackGInput",
-  "default": true
+  "default": true,
+  "covers": [
+    "Xbox and PlayStation pads mapped as on the consoles, Start button included",
+    "Vibration, cut from the computer versions, put back",
+    "Two layouts: the PlayStation 2 one, or one like the later games",
+    "Pad buttons in the help texts, and cheats entered on the pad",
+    "Switches between pad and keyboard by whichever you used last"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

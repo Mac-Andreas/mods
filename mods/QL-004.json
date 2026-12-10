@@ -10,5 +10,12 @@
     "match": "downtown.?night|(^|_)night\\.zip$"
   },
   "pack": "nightwindows",
-  "key": "PackNightWindows"
+  "key": "PackNightWindows",
+  "covers": [
+    "Downtown Los Santos' office towers with lit windows at night",
+    "22 buildings and skyscrapers changed, with night textures of their own"
+  ],
+  "kept": [
+    "All of it: its 22 lit buildings over Proper Fixes' versions"
+  ]
 }

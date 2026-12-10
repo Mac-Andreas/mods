@@ -11,5 +11,12 @@
     "match": "new.?air.?conditioners|novye.?kondicionery"
   },
   "pack": "newaircon",
-  "key": "PackNewAircon"
+  "key": "PackNewAircon",
+  "covers": [
+    "New air conditioners in Los Santos' alleys",
+    "Their fans turning, with an animation of their own"
+  ],
+  "kept": [
+    "All of it: its air conditioner over Proper Fixes' and RoSA's versions"
+  ]
 }

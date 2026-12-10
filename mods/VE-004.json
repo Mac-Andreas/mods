@@ -12,5 +12,15 @@
     "match": "lively.?vehicle.?physics"
   },
   "pack": "livelyphysics",
-  "key": "PackLivelyPhysics"
+  "key": "PackLivelyPhysics",
+  "covers": [
+    "Cars with weight: they dive when braking, squat when accelerating, lean in turns",
+    "Wheelspin, burnouts, stalls, and engines that crank before they start",
+    "Burst tyres run on the rim; doors, bonnets and boots are solid and stop bullets",
+    "Bikes with real burnouts, wheelies and stoppies",
+    "Tyre smoke that trails, dust on dirt, and fires that spread from the fuel cap"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

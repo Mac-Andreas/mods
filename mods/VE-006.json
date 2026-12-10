@@ -1,12 +1,22 @@
 {
   "id": "VE-006",
   "title": "Dynamic Glass Shattering",
-  "author": "its author",
+  "author": "Mostafa Mito",
+  "version": "v0.17",
   "added": "2026-12-04",
   "about": "Vehicle windows that crack and shatter where they are hit.",
-  "missing": "Not installable: most of its hooks copy the game's code into memory as they install, which a translated game can't run.",
+  "link": "https://libertycity.net/files/gta-san-andreas/244150-dynamic-glass-shattering.html",
+  "missing": "Not installable yet: it needs parts of Microsoft's C library MacAndreas doesn't have yet, and its hook on repairing a car would call itself until the game stops.",
   "download": {
     "cache": "dynamic-vehicle-glass",
     "match": "dynamic.?(vehicle.?)?glass"
-  }
+  },
+  "covers": [
+    "Bullet holes in vehicle windows, sized by the weapon",
+    "Windscreens crack and give way; side windows shatter into small pieces",
+    "Falling shards, and glass that cracks in the heat of a fire"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

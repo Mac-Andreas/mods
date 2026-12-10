@@ -12,5 +12,14 @@
     "match": "bullet.?works"
   },
   "pack": "bulletworks",
-  "key": "PackBulletWorks"
+  "key": "PackBulletWorks",
+  "covers": [
+    "Bullet holes that match the surface: concrete, metal, wood, glass or flesh",
+    "Cracked car windows where bullets hit",
+    "Reloading at any time",
+    "Bullet casings that drop to the ground"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

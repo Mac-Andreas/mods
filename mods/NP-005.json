@@ -1,8 +1,16 @@
 {
   "id": "NP-005",
   "title": "Ragdoll Bullet Physics",
-  "author": "Junior_Djjr",
+  "author": "madleg; fix: sociopart; settings and missions fix: Junior_Djjr",
   "added": "2026-12-04",
   "about": "People fall as bodies do when shot.",
-  "missing": "Not implemented yet: a plugin, to be translated like SilentPatch."
+  "link": "https://www.mixmods.com.br/2021/09/mod-ragdoll-bullet-physics-fix-fisica-realista/",
+  "missing": "Not implemented yet: a plugin, to be translated like SilentPatch, without its script that changes the frame limit.",
+  "covers": [
+    "People fall as bodies do when shot",
+    "Falls worked out by physics, not fixed death animations"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

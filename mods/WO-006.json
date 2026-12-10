@@ -10,5 +10,12 @@
     "match": "smoke.?in.?factory"
   },
   "pack": "factorysmoke",
-  "key": "PackFactorySmoke"
+  "key": "PackFactorySmoke",
+  "covers": [
+    "Smoke rising from 50 factory chimneys and pipes",
+    "Most of them in Las Venturas, some in San Fierro"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

@@ -14,5 +14,13 @@
   "key": "PackRainAudio",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "Rain heard on roofs, cars and the ground",
+    "Rain muffled when you are indoors",
+    "New rain sounds"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

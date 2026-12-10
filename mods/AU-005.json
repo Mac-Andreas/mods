@@ -9,5 +9,14 @@
   "download": {
     "cache": "rebound-spatial-audio",
     "match": "rebound"
-  }
+  },
+  "covers": [
+    "Echoes and reverb from the walls and spaces around you",
+    "Sounds muffled and blocked by the walls between you and them",
+    "Doppler, underwater and low-health effects",
+    "More echo in tunnels and between tall buildings"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

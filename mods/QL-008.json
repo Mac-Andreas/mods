@@ -16,5 +16,34 @@
   "needs": [
     "rosa",
     "skygfx"
+  ],
+  "covers": [
+    "Over 5,000 fixes to the map, its models and their lights",
+    "Vehicles', weapons' and pickups' models fixed as well",
+    "Distant trees on the horizon (LOD Vegetation)",
+    "Map details from the PlayStation 2 and Xbox versions, and the PlayStation 2 grass",
+    "Its own radar map, at 256 px (Proper Radar)"
+  ],
+  "duplicates": [
+    {
+      "pack": "atmos90s",
+      "text": "Its fixes to 375 vehicle models, while 90s Atmosphere Vehicle Pack's cars are on"
+    },
+    {
+      "pack": "skins",
+      "text": "16 people's models, HD Skins' own used instead"
+    },
+    {
+      "pack": "osa",
+      "text": "127 models of the buildings Open SA opens, Open SA's used instead"
+    },
+    {
+      "pack": "interface",
+      "text": "Its 256 px radar map, Appropriate Interface's 512 px one used instead"
+    }
+  ],
+  "kept": [
+    "Its fixes to the rest of the map: buildings, objects and lights",
+    "Distant trees and the console versions' map details"
   ]
 }

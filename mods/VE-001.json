@@ -1,8 +1,13 @@
 {
   "id": "VE-001",
   "title": "Revamped Vehicles Project",
-  "author": "Kiloryu",
+  "author": "KiloRyu and team",
   "added": "2026-12-04",
-  "about": "The vehicles remade in HD, in the most balanced of its sets.",
-  "missing": "Not downloaded yet: from its site."
+  "about": "The vehicles remade in HD, in its ReSmooth set.",
+  "link": "https://kiloryumods.my.canva.site/revampedvehiclesproject",
+  "missing": "Not downloaded yet: from its site. It needs ModelExtras, to be built, and its cars clash with 90s AVP's.",
+  "covers": [
+    "The state's vehicles remade in HD",
+    "In its ReSmooth set, the newest"
+  ]
 }

@@ -12,7 +12,11 @@
   },
   "pack": "homelessinsects",
   "key": "PackHomelessInsects",
-  "without": [
-    "skins"
+  "covers": [
+    "Flies buzzing around the homeless",
+    "On the 9 homeless people's own models"
+  ],
+  "kept": [
+    "The flies, on HD Skins' tramps too"
   ]
 }

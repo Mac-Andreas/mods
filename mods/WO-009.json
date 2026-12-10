@@ -14,5 +14,15 @@
   "needs": [
     "skygfxextended",
     "properfixes"
+  ],
+  "covers": [
+    "Trees, palms, desert plants and grass from several vegetation mods",
+    "Forest pines and desert plants from Insanity Vegetation",
+    "Palms from V Palms Neon and Formal",
+    "Trees that sway in the wind, with SkyGfx Extended's wind shader",
+    "Distant trees to match, for Proper Fixes' LOD Vegetation"
+  ],
+  "kept": [
+    "All of it: its trees over Proper Fixes' and RoSA's versions"
   ]
 }

@@ -14,5 +14,14 @@
   "key": "PackAmmuWeapons",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "The weapons on Ammu-Nation's walls and counters as 3D models, not drawings",
+    "In every Ammu-Nation shop, put in place by scripts",
+    "The shop's textures with the painted weapons taken off"
+  ],
+  "kept": [
+    "The 3D weapon models on the walls and counters",
+    "Its 48 shop boards without painted guns, over RoSA's painted ones"
   ]
 }

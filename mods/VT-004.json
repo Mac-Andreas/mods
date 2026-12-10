@@ -11,5 +11,20 @@
     "match": "ufo.?photos|fotografii.?nlo"
   },
   "pack": "ufophotos",
-  "key": "PackUfoPhotos"
+  "key": "PackUfoPhotos",
+  "covers": [
+    "The UFO photos on the Lil' Probe Inn's walls, from the Xbox version",
+    "A fixed model of the photos, with frames that fit them"
+  ],
+  "duplicates": [
+    {
+      "pack": "rosa",
+      "text": "34 bar textures RoSA also has, most of them larger: RoSA's are used"
+    }
+  ],
+  "kept": [
+    "Its Xbox photos, over RoSA's PC ones",
+    "Its model of the framed photos",
+    "6 textures of its own"
+  ]
 }

@@ -16,5 +16,14 @@
   "needs": [
     "cleo",
     "cleoplus"
+  ],
+  "covers": [
+    "Five side missions from Liberty City Stories and Vice City Stories, green on the map",
+    "Beach Patrol, Fire Copter and Air Rescue: lifeguarding, firefighting and rooftop rescues",
+    "Car Salesman: drive as each buyer asks, with endless levels",
+    "Trash Dash: collect the rubbish in a garbage truck against the clock"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

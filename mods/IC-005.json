@@ -14,5 +14,15 @@
   "pack": "truemenu",
   "without": [
     "trueclassic"
+  ],
+  "covers": [
+    "New title, pause and save menus, for mouse, keyboard and pad",
+    "A bigger map, with a haze over places you haven't been",
+    "Save previews, autosave and a 100% checklist kept with each save",
+    "CJ in 3D on the stats screen",
+    "Two looks, Classic and Special Edition, and menu music"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

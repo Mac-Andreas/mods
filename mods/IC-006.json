@@ -14,5 +14,12 @@
   "pack": "trueclassic",
   "without": [
     "truemenu"
+  ],
+  "covers": [
+    "TrueMenu's classic look: the original game's artwork, cursor and map marker",
+    "Seven title-screen pictures, in 2K or 4K"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

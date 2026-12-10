@@ -10,5 +10,13 @@
     "match": "peds?.?run.?fix"
   },
   "pack": "pedsrun",
-  "key": "PackPedsRun"
+  "key": "PackPedsRun",
+  "covers": [
+    "Old people run slowly instead of sprinting",
+    "Drunk people walk as drunks do",
+    "Police officers run in a panic when they flee"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

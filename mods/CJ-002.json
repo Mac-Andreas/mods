@@ -14,5 +14,12 @@
   "key": "PackLadders",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "CJ climbs up and down ladders around the map",
+    "With a climbing animation of its own"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

@@ -15,5 +15,15 @@
   "needs": [
     "cleo",
     "cleoplus"
+  ],
+  "covers": [
+    "People busy around the state: cleaners, street musicians, vendors and builders",
+    "Shops closing at night in the Market area, and gangs playing dice",
+    "The Las Venturas drive-in cinema open at night, with cars and people watching",
+    "Bandits in alleys, a lifeguard at the beach, people on trams and at bus stops",
+    "Postmen with models of their own"
+  ],
+  "kept": [
+    "All of it: its drive-in screen over RoSA's and Proper Fixes' versions"
   ]
 }

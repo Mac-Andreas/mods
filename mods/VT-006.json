@@ -11,5 +11,13 @@
     "match": "combat.?fx"
   },
   "pack": "combatfx",
-  "key": "PackCombatFX"
+  "key": "PackCombatFX",
+  "covers": [
+    "Muzzle flashes, bullet impacts, blood and explosions remade",
+    "New fire, smoke and particle effects",
+    "Blood drops and headshot effects"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

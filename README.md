@@ -60,4 +60,7 @@ setting under it.
 | `download.cache` | The name MacAndreas keeps the download under. |
 | `needs` | The mods it needs, by their `pack` names (`["rosa", "skygfx"]`): its row says "Needs …", and its switch stays off until they are on. CLEO and CLEO+ (`cleo`, `cleoplus`) come with the mods that need them. |
 | `without` | The mods it can't be used with, by their `pack` names: its row says "Not with …", and it is left out while one of them is on. |
+| `covers` | What it covers: a few short lines, in its row's dropdown (the chevron before its name). |
+| `duplicates` | What of it a big pack has too, each `{"pack": "rosa", "text": "…"}`: the dropdown shows it left out (grey) while that pack is on, and back in (green) while it's off. |
+| `kept` | What it keeps of its own with the big packs on: lines in green in the dropdown. |
 | `pack`, `key`, `default`, `env`, `parent`, `follow` | How MacAndreas installs it. Only for mods it has an install recipe for: leave them as they are. |

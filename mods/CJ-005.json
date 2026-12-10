@@ -14,5 +14,12 @@
   "key": "PackChangeGear",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "CJ changes gear as he drives, his hand on the gear stick",
+    "Other drivers change gear too"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

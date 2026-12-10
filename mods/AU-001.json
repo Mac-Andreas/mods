@@ -11,5 +11,12 @@
   },
   "pack": "sounds",
   "key": "NoPackSounds",
-  "default": true
+  "default": true,
+  "covers": [
+    "219 of the game's sound effects as they were recorded, without compression",
+    "Vehicles, footsteps and mission sounds among them"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

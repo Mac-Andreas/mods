@@ -11,5 +11,12 @@
     "match": "vehdeform"
   },
   "pack": "vehdeform",
-  "key": "PackVehDeform"
+  "key": "PackVehDeform",
+  "covers": [
+    "Vehicles' bodywork bends in where it is hit",
+    "The damage stays until the vehicle is repaired"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

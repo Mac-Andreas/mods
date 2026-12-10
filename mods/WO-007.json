@@ -10,5 +10,12 @@
     "match": "welcome.?las.?venturas"
   },
   "pack": "lvsign",
-  "key": "PackLVSign"
+  "key": "PackLVSign",
+  "covers": [
+    "The Welcome to Las Venturas sign remastered in HD",
+    "New models for the sign, with its collision"
+  ],
+  "kept": [
+    "All of it: its sign over RoSA's and Proper Fixes' versions"
+  ]
 }

@@ -13,7 +13,12 @@
   },
   "pack": "immerse",
   "key": "PackImmerse",
-  "without": [
-    "osa"
+  "covers": [
+    "Shops and buildings of east and south Los Santos lit in colour at night",
+    "120 buildings relit, the light built into their models"
+  ],
+  "kept": [
+    "All of it: its 120 buildings' night light",
+    "On Open SA's opened buildings too: its light put on their models"
   ]
 }

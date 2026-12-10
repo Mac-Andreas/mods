@@ -14,5 +14,12 @@
   "key": "PackMoveHead",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "CJ turns his head to where the camera points",
+    "He looks where you are looking, not only straight ahead"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

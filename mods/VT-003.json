@@ -11,5 +11,20 @@
     "match": "hd.?prop.?models|^hd.?props[_.-](?!\\d+_808144)"
   },
   "pack": "hdprops",
-  "key": "PackHDProps"
+  "key": "PackHDProps",
+  "covers": [
+    "Props remade as HD models: surfboards, cones, a cable drum, a pallet and the fire hydrant",
+    "A shark and a turtle in HD",
+    "The katana, the pizza box and pickups such as adrenaline in HD"
+  ],
+  "duplicates": [
+    {
+      "pack": "rosa",
+      "text": "32 textures RoSA also has, 29 of them larger"
+    }
+  ],
+  "kept": [
+    "Its 16 HD models, over Proper Fixes' versions",
+    "24 textures of its own, the HD props' main ones"
+  ]
 }

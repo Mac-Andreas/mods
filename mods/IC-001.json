@@ -11,5 +11,12 @@
   },
   "pack": "interface",
   "key": "NoPackInterface",
-  "default": true
+  "default": true,
+  "covers": [
+    "The HUD and the radar's icons in HD",
+    "Loading screens in 4K, and the menus redone",
+    "The Definitive Edition's intro videos",
+    "The radar and map at 512 px (Proper Radar), and the mobile version's font",
+    "Arcade games, cards, slots, roulette, pool and betting screens in HD"
+  ]
 }

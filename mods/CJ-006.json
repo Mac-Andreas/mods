@@ -11,5 +11,13 @@
     "match": "advanced.?aiming|imcamaim"
   },
   "pack": "aimshoulder",
-  "key": "PackAimShoulder"
+  "key": "PackAimShoulder",
+  "covers": [
+    "Aiming over CJ's shoulder, as in the later games",
+    "Switch to the other shoulder at any time",
+    "Set up for every weapon"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

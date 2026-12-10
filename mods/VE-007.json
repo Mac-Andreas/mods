@@ -7,5 +7,12 @@
   "about": "Wheels come off in crashes.",
   "link": "https://github.com/JuniorDjjr/wheel-detach",
   "pack": "wheeldetach",
-  "key": "PackWheelDetach"
+  "key": "PackWheelDetach",
+  "covers": [
+    "A damaged car's wheel can come off in a hard crash",
+    "Hard landings can burst a tyre or knock a wheel off"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
 }

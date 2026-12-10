@@ -15,5 +15,13 @@
   "needs": [
     "cleo",
     "cleoplus"
+  ],
+  "covers": [
+    "Better fighting from everyone, with new melee moves and combos",
+    "Combos that knock the loser down, and fighters who cover up and push",
+    "New fight animations for fists and melee weapons"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }

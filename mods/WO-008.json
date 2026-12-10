@@ -10,5 +10,12 @@
     "match": "big.?ear"
   },
   "pack": "telescope",
-  "key": "PackTelescope"
+  "key": "PackTelescope",
+  "covers": [
+    "The Big Ear radio telescope in the desert, from the Definitive Edition",
+    "A smoother, more detailed model of the dish"
+  ],
+  "kept": [
+    "All of it: its telescope over Proper Fixes' version"
+  ]
 }

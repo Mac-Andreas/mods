@@ -11,5 +11,14 @@
     "match": "(?<!facial)(?<!facial.)anim(ation)?.?fix"
   },
   "pack": "animfix",
-  "key": "PackAnimFix"
+  "key": "PackAnimFix",
+  "covers": [
+    "63 animations fixed to work right with every character",
+    "No more twisted chests in fights, sneaking, heavy weapons and driving",
+    "Jaws and eyebrows move properly in facial animations",
+    "Includes the facial fix: mouths open properly when people talk"
+  ],
+  "kept": [
+    "All of it, and with Facial Animation Fix on, in one file with its face fixes"
+  ]
 }

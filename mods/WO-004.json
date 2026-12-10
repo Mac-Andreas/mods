@@ -14,6 +14,14 @@
   "key": "PackPier",
   "needs": [
     "cleo",
-    "cleoplus"
+    "cleoplus",
+    "properfixes"
+  ],
+  "covers": [
+    "The Santa Maria pier extended, with a turning Ferris wheel",
+    "A carousel, a ticket stand and 3D fences along the pier"
+  ],
+  "kept": [
+    "All of it: its pier pieces over Proper Fixes' versions"
   ]
 }

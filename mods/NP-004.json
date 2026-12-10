@@ -12,7 +12,12 @@
   "pack": "faces",
   "key": "NoPackFaces",
   "default": true,
-  "without": [
-    "animfix"
+  "covers": [
+    "People talk with their mouths open, not just moving their lips",
+    "They chew with their mouths closed",
+    "Eyebrows no longer rise too high"
+  ],
+  "kept": [
+    "Its face fixes, in one file with Animation Fix's when both are on"
   ]
 }

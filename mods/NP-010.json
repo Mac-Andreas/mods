@@ -14,5 +14,12 @@
   "key": "PackDirtRoads",
   "needs": [
     "cleo"
+  ],
+  "covers": [
+    "Traffic on the countryside's dirt roads",
+    "Cars now use the dirt roads, which the game left without traffic"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
   ]
 }
