@@ -5,7 +5,17 @@
   "added": "2026-12-04",
   "about": "People fall as bodies do when shot.",
   "link": "https://www.mixmods.com.br/2021/09/mod-ragdoll-bullet-physics-fix-fisica-realista/",
-  "missing": "Not implemented yet: a plugin, to be translated like SilentPatch, without its script that changes the frame limit.",
+  "link2": "https://www.gtaall.com/gta-san-andreas/mods/214520-ragdoll-bullet-physics-and-fix-real-physi.html",
+  "download": {
+    "cache": "ragdoll-bullet-physics",
+    "match": "ragdoll.?bullet.?physics"
+  },
+  "pack": "ragdoll",
+  "key": "PackRagdoll",
+  "needs": [
+    "cleo"
+  ],
+  "status": "Being tested in the game.",
   "covers": [
     "People fall as bodies do when shot",
     "Falls worked out by physics, not fixed death animations"
