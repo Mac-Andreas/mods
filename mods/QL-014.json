@@ -11,5 +11,8 @@
     "match": "homeless.?insects"
   },
   "pack": "homelessinsects",
-  "key": "PackHomelessInsects"
+  "key": "PackHomelessInsects",
+  "without": [
+    "skins"
+  ]
 }

@@ -6,7 +6,6 @@
   "added": "2026-12-04",
   "about": "Wanted stars for breaking the law, as in the later games (optional).",
   "link": "https://www.mixmods.com.br/2022/03/rules-mod-estrela-de-procurado-ao-quebrar-leis/",
-  "missing": "Not yet tried in game.",
   "download": {
     "cache": "cleo-rules-mod",
     "match": "rules.?mod"
@@ -15,5 +14,6 @@
   "key": "PackRules",
   "needs": [
     "cleo"
-  ]
+  ],
+  "status": "Being tested in the game."
 }

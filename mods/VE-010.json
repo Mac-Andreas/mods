@@ -11,5 +11,8 @@
     "match": "hqwheels|round.?wheels"
   },
   "pack": "roundwheels",
-  "key": "PackRoundWheels"
+  "key": "PackRoundWheels",
+  "without": [
+    "atmos90s"
+  ]
 }

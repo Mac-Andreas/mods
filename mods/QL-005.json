@@ -12,5 +12,8 @@
     "match": "immerse.?yourself"
   },
   "pack": "immerse",
-  "key": "PackImmerse"
+  "key": "PackImmerse",
+  "without": [
+    "osa"
+  ]
 }
