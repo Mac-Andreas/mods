@@ -6,11 +6,13 @@
   "added": "2026-12-04",
   "about": "Vehicles dent where they are hit: the body, hood and trunk, fenders, doors and roof.",
   "link": "https://libertycity.net/files/gta-san-andreas/242617-localdent-0-7-hotfix-2-vehicle.html",
-  "missing": "Not installable yet: its hooks need Windows calls MacAndreas doesn't have yet (a list of the game's threads, and parts of Microsoft's C library).",
+  "status": "Being tested in the game.",
   "download": {
     "cache": "localdent",
     "match": "local.?dent"
   },
+  "pack": "localdent",
+  "key": "PackLocalDent",
   "covers": [
     "Vehicles dent where they are hit: fenders fold, doors and roofs bend",
     "Bumpers bend, and the lights follow the dents",
@@ -18,5 +20,9 @@
   ],
   "kept": [
     "All of it: none of it is in the big packs"
+  ],
+  "without": [
+    "vehdeform",
+    "glass"
   ]
 }
