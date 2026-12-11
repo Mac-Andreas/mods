@@ -63,4 +63,5 @@ setting under it.
 | `covers` | What it covers: a few short lines, in its row's dropdown (the chevron before its name). |
 | `duplicates` | What of it a big pack has too, each `{"pack": "rosa", "text": "…"}`: the dropdown shows it left out (grey) while that pack is on, and back in (green) while it's off. |
 | `kept` | What it keeps of its own with the big packs on: lines in green in the dropdown. |
+| `images` | Its pictures, one to four `https://` links from its own page (`scripts/mod-images.py` finds them): shown in its dropdown, loaded from that site, never copied. |
 | `pack`, `key`, `default`, `env`, `parent`, `follow` | How MacAndreas installs it. Only for mods it has an install recipe for: leave them as they are. |

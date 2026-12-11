@@ -8,8 +8,8 @@ import sys
 PREFIXES = {'VT', 'IC', 'AU', 'CJ', 'VE', 'NP', 'WO', 'QL', 'GR', 'CE', 'AS'}
 FIELDS = {'id', 'title', 'author', 'version', 'added', 'about', 'link', 'link2', 'status', 'missing',
           'download', 'pack', 'key', 'default', 'env', 'parent', 'follow', 'needs', 'without',
-          'covers', 'duplicates', 'kept'}
-TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'covers', 'duplicates', 'kept'}
+          'covers', 'duplicates', 'kept', 'images'}
+TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'covers', 'duplicates', 'kept', 'images'}
 
 here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mods')
 problems, ids = [], {}
@@ -64,6 +64,10 @@ for name in sorted(os.listdir(here)):
     for k in ('link', 'link2'):
         if k in m and not m[k].startswith('https://'):
             problems.append(f'{path}: "{k}" is not an https:// link')
+    v = m.get('images')  # (its pictures, from its page: at most four)
+    if v is not None and (not isinstance(v, list) or not v or len(v) > 4 or
+                          not all(isinstance(u, str) and u.startswith('https://') for u in v)):
+        problems.append(f'{path}: "images" is not a list of one to four https:// links')
     dl = m.get('download')
     if dl is not None:
         if not isinstance(dl, dict) or set(dl) - {'match', 'cache'}:
