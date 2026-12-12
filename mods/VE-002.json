@@ -5,7 +5,6 @@
   "added": "2026-12-04",
   "about": "The city's vehicles replaced with real cars of the nineties, in the cutscenes too.",
   "link": "https://libertycity.net/files/file129456.html",
-  "status": "Not yet tried in game. Its moving parts need VehFuncs (Vehicle Enhancements).",
   "download": {
     "cache": "90s-atmosphere-vehicle-pack",
     "match": "\\b90.?s.?atmosphere"

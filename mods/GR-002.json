@@ -15,7 +15,6 @@
   "needs": [
     "cleo"
   ],
-  "status": "Being tested in the game.",
   "covers": [
     "A wanted star for speeding, above about 140 km/h",
     "A wanted star for driving on the pavement too long",

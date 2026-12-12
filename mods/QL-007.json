@@ -6,7 +6,6 @@
   "added": "2026-12-04",
   "about": "Searchlights on the beach lighthouse and the pyramid; with Proper Fixes on, the lighthouse only.",
   "link": "https://www.mixmods.com.br/2020/01/lighthouse-pyramid-fix-farol-e-piramide-com-luz/",
-  "status": "Not yet tried in game.",
   "download": {
     "cache": "lighthouse-pyramid-fix",
     "match": "lighthouse.?(&|and|e)?.?pyramid"

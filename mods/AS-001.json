@@ -6,7 +6,6 @@
   "added": "2026-12-04",
   "about": "Side missions from the two Stories games, in SA.",
   "link": "https://libertycity.net/files/file213075.html",
-  "status": "Implementing (80% done): runs on CLEO and CLEO+, being tested in the game.",
   "download": {
     "cache": "cleo-side-missions-vcs-lcs",
     "match": "vcs.?(&|and)?.?lcs|side.?missions|update.?06.?09.?2024"
