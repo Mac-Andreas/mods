@@ -5,7 +5,6 @@
   "added": "2026-12-04",
   "about": "The trailer parks lived in: people inside, lights at night, doors that open.",
   "link": "https://libertycity.net/files/file179872.html",
-  "status": "Implementing (80% done): translated with the game, being tested in it.",
   "download": {
     "cache": "plugin-lively-trailers",
     "match": "trejjlery|lively.?trailers"
