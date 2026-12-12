@@ -6,7 +6,7 @@
   "added": "2026-12-04",
   "about": "Cars with weight: they dive, squat and lean; wheelspin, burnouts, tyre bursts, stalls.",
   "link": "https://libertycity.net/files/gta-san-andreas/246038-izzys-lively-vehicle-physics-2-1.html",
-  "status": "Crashes the game now and then with cars about, out of town (being looked into): leave it off for now.",
+  "status": "Being tested in the game. Its breakable glass stays off: it crashed the game now and then.",
   "download": {
     "cache": "lively-vehicle-physics",
     "match": "lively.?vehicle.?physics"
