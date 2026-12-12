@@ -6,13 +6,15 @@
   "added": "2026-12-05",
   "about": "Trees, palms, desert plants and grass from three vegetation mods, swaying in the wind.",
   "link": "https://libertycity.net/files/gta-san-andreas/242353-v-vegetation-mix-with-wind-shader.html",
-  "missing": "Needs SkyGfx Extended, Junior_Djjr's SkyGfx, which MacAndreas doesn't have yet: the wind shader its models need (their wind is in their vertex alpha, see-through without it).",
+  "status": "Being tested in the game. Needs SkyGfx Extended and Proper Fixes.",
   "download": {
     "cache": "v-vegetation-mix",
     "match": "v.?vegetation.?mix"
   },
+  "pack": "vegmix",
+  "key": "PackVegMix",
   "needs": [
-    "skygfxextended",
+    "skygfxext",
     "properfixes"
   ],
   "covers": [
