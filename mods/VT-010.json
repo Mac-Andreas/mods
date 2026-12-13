@@ -4,23 +4,20 @@
   "author": "Junior_Djjr, after aap's SkyGfx",
   "version": "v1.7",
   "added": "2026-12-12",
-  "about": "SkyGfx with trees and plants that sway in the wind, built on your Mac from its source.",
+  "about": "The PS2 version's look on the Mac, with trees and plants that sway in the wind.",
   "link": "https://github.com/JuniorDjjr/skygfx",
   "link2": "https://www.mixmods.com.br/2024/03/sa-skygfx/",
-  "status": "Being tested in the game.",
   "pack": "skygfxext",
-  "key": "PackSkyGfxExt",
-  "without": [
-    "skygfx"
-  ],
+  "key": "NoPackSkyGfxExt",
+  "default": true,
   "covers": [
-    "SkyGfx's PS2 look, with the same settings (SkyGfx's Settings)",
+    "The SkyGfx MacAndreas uses: the PS2 version's look, with SkyGfx's settings and its own (its Settings button)",
     "Trees and plants that sway in the wind, stronger in a storm: the models made for it, Proper Fixes' and V Vegetation Mix's",
     "Those models' swaying parts no longer see-through",
     "Reflections that follow the camera, and road signs drawn as buildings are",
     "Built on your Mac from its source on GitHub, never shipped: it has no licence"
   ],
   "kept": [
-    "All of it: in place of SkyGfx, one or the other"
+    "All of it: on unless you turn it off"
   ]
 }
