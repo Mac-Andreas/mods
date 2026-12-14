@@ -15,7 +15,6 @@
   "needs": [
     "cleo"
   ],
-  "status": "Being tested in the game.",
   "covers": [
     "People fall as bodies do when shot",
     "Falls worked out by physics, not fixed death animations"
