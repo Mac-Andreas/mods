@@ -26,5 +26,12 @@
   "kept": [
     "Its trailer homes, inside and out",
     "Its map and collision changes, with Proper Fixes' fixes kept"
-  ]
+  ],
+  "fps": {
+    "avg": 71.1,
+    "low": 61.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

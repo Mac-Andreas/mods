@@ -26,5 +26,12 @@
     "livelyphysics",
     "localdent",
     "vehdeform"
-  ]
+  ],
+  "fps": {
+    "avg": 70.8,
+    "low": 60.9,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

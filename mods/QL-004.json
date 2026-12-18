@@ -17,5 +17,12 @@
   ],
   "kept": [
     "All of it: its 22 lit buildings over Proper Fixes' versions"
-  ]
+  ],
+  "fps": {
+    "avg": 73.3,
+    "low": 61.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

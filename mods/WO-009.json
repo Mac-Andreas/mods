@@ -25,5 +25,12 @@
   ],
   "kept": [
     "All of it: its trees over Proper Fixes' and RoSA's versions"
-  ]
+  ],
+  "fps": {
+    "avg": 63.2,
+    "low": 54.0,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

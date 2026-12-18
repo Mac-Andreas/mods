@@ -18,5 +18,12 @@
   ],
   "kept": [
     "All of it: its 231 relit buildings over Proper Fixes' versions"
-  ]
+  ],
+  "fps": {
+    "avg": 72.5,
+    "low": 64.8,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

@@ -62,6 +62,7 @@ setting under it.
 | `without` | The mods it can't be used with, by their `pack` names: its row says "Not with …", and it is left out while one of them is on. Two each without the other are one or the other: switching one on switches the other off. |
 | `downloads` | The mods whose downloads it goes over, by their `pack` names (`["truemenu"]`: True Classic is laid over TrueMenu's files): its switch stays off until they are downloaded too. |
 | `covers` | What it covers: a few short lines, in its row's dropdown (the chevron before its name). |
+| `fps` | Its frame rate measured alone over the essentials: `{"avg", "low", "base", "chip", "date"}` (frames a second: average, 1% low, the essentials alone in the same run; the Mac; the day). The Log tab shows the average beside the mod. |
 | `duplicates` | What of it a big pack has too, each `{"pack": "rosa", "text": "…"}`: the dropdown shows it left out (grey) while that pack is on, and back in (green) while it's off. |
 | `kept` | What it keeps of its own with the big packs on: lines in green in the dropdown. |
 | `pack`, `key`, `default`, `env`, `parent`, `follow` | How MacAndreas installs it. Only for mods it has an install recipe for: leave them as they are. |

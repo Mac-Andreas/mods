@@ -17,5 +17,12 @@
   ],
   "kept": [
     "All of it: its air conditioner over Proper Fixes' and RoSA's versions"
-  ]
+  ],
+  "fps": {
+    "avg": 71.8,
+    "low": 61.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

@@ -25,5 +25,12 @@
   ],
   "kept": [
     "All of it: its drive-in screen over RoSA's and Proper Fixes' versions"
-  ]
+  ],
+  "fps": {
+    "avg": 72.0,
+    "low": 64.3,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

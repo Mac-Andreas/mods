@@ -18,5 +18,12 @@
   ],
   "kept": [
     "All of it: none of it is in the big packs"
-  ]
+  ],
+  "fps": {
+    "avg": 73.0,
+    "low": 63.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

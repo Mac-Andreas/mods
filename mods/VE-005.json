@@ -23,5 +23,12 @@
   "without": [
     "vehdeform",
     "glass"
-  ]
+  ],
+  "fps": {
+    "avg": 66.7,
+    "low": 57.9,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

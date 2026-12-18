@@ -22,5 +22,12 @@
   "kept": [
     "The 3D weapon models on the walls and counters",
     "Its 48 shop boards without painted guns, over RoSA's painted ones"
-  ]
+  ],
+  "fps": {
+    "avg": 72.4,
+    "low": 61.7,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

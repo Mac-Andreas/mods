@@ -19,5 +19,12 @@
   ],
   "kept": [
     "All of it: on unless you turn it off"
-  ]
+  ],
+  "fps": {
+    "avg": 70.3,
+    "low": 58.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

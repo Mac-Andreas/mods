@@ -18,5 +18,12 @@
   ],
   "kept": [
     "All of it: its characters over RoSA's, Proper Fixes' and HD Skins' versions"
-  ]
+  ],
+  "fps": {
+    "avg": 73.3,
+    "low": 62.0,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

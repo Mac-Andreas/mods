@@ -18,5 +18,12 @@
     "The Definitive Edition's intro videos",
     "The radar and map at 512 px (Proper Radar), and the mobile version's font",
     "Arcade games, cards, slots, roulette, pool and betting screens in HD"
-  ]
+  ],
+  "fps": {
+    "avg": 71.9,
+    "low": 61.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

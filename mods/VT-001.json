@@ -44,5 +44,12 @@
   "kept": [
     "The map's, interiors' and cutscenes' textures",
     "Weapons' textures, and CJ's clothes and tattoos"
-  ]
+  ],
+  "fps": {
+    "avg": 69.8,
+    "low": 58.9,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

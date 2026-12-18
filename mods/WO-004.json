@@ -22,5 +22,12 @@
   ],
   "kept": [
     "All of it: its pier pieces over Proper Fixes' versions"
-  ]
+  ],
+  "fps": {
+    "avg": 64.2,
+    "low": 53.6,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

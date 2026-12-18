@@ -20,5 +20,12 @@
   ],
   "kept": [
     "All of it, and with Facial Animation Fix on, in one file with its face fixes"
-  ]
+  ],
+  "fps": {
+    "avg": 73.0,
+    "low": 65.3,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

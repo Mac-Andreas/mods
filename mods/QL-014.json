@@ -17,5 +17,12 @@
   ],
   "kept": [
     "The flies, on HD Skins' tramps too"
-  ]
+  ],
+  "fps": {
+    "avg": 68.6,
+    "low": 53.4,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }

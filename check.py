@@ -8,8 +8,8 @@ import sys
 PREFIXES = {'VT', 'IC', 'AU', 'CJ', 'VE', 'NP', 'WO', 'QL', 'GR', 'CE', 'AS'}
 FIELDS = {'id', 'title', 'author', 'version', 'added', 'about', 'link', 'link2', 'status', 'missing',
           'download', 'pack', 'key', 'default', 'env', 'parent', 'follow', 'needs', 'without',
-          'downloads', 'covers', 'duplicates', 'kept'}
-TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'downloads', 'covers', 'duplicates', 'kept'}
+          'downloads', 'covers', 'duplicates', 'kept', 'fps'}
+TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'downloads', 'covers', 'duplicates', 'kept', 'fps'}
 
 here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mods')
 problems, ids = [], {}
@@ -59,6 +59,12 @@ for name in sorted(os.listdir(here)):
             isinstance(d, dict) and set(d) == {'pack', 'text'} and isinstance(d['pack'], str) and
             re.fullmatch(r'[a-z0-9_]+', d['pack']) and isinstance(d['text'], str) and d['text'].strip() for d in v)):
         problems.append(f'{path}: "duplicates" is not a list of {{"pack": "rosa", "text": "..."}}')
+    # Its frame rate measured alone over the essentials: {"avg", "low" (the
+    # 1% low), "base" (the essentials alone, the same run), "chip", "date"}.
+    v = m.get('fps')
+    if v is not None and (not isinstance(v, dict) or set(v) - {'avg', 'low', 'base', 'chip', 'date'} or
+                          not isinstance(v.get('avg'), (int, float)) or v['avg'] <= 0):
+        problems.append(f'{path}: "fps" is not {{"avg": 71.2, "low": 61.0, "base": 72.1, "chip": "...", "date": "..."}}')
     if 'default' in m and not isinstance(m['default'], bool):
         problems.append(f'{path}: "default" is not true or false')
     for k in ('link', 'link2'):

@@ -20,5 +20,12 @@
   "kept": [
     "All of it: its 120 buildings' night light",
     "On Open SA's opened buildings too: its light put on their models"
-  ]
+  ],
+  "fps": {
+    "avg": 71.5,
+    "low": 64.8,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }
