@@ -12,12 +12,20 @@
   "pack": "atmos90s",
   "key": "PackAtmos90s",
   "needs": [
-    "vehfuncs"
+    "vehfuncs",
+    "cleo"
   ],
   "covers": [
     "About 150 of the state's cars replaced with real cars of the nineties",
     "Bikes, boats, helicopters, trains and the tram too",
     "The cutscenes' cars to match",
     "HD tuning parts in the garages (Wild Upgraded Your Cars 2)"
-  ]
+  ],
+  "fps": {
+    "avg": 64.2,
+    "low": 42.3,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
 }
