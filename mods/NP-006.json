@@ -4,6 +4,7 @@
   "author": "thalilmythos and DeltaCJ",
   "added": "2026-12-04",
   "about": "People fight better, with new melee moves.",
+  "multiplayer": false,
   "link": "https://www.mixmods.com.br/2021/08/combat-improvement-and-melee-overhaul-melhorar-lutas/",
   "status": "Implementing (80% done): runs on CLEO and CLEO+, being tested in the game.",
   "download": {
@@ -18,7 +19,7 @@
   ],
   "covers": [
     "Better fighting from everyone, with new melee moves and combos",
-    "Combos that knock the loser down, and fighters who cover up and push",
+    "Combos that knock the loser down and fighters who cover up and push",
     "New fight animations for fists and melee weapons"
   ],
   "kept": [

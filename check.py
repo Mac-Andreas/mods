@@ -8,8 +8,9 @@ import sys
 PREFIXES = {'VT', 'IC', 'AU', 'CJ', 'VE', 'NP', 'WO', 'QL', 'GR', 'CE', 'AS'}
 FIELDS = {'id', 'title', 'author', 'version', 'added', 'about', 'link', 'link2', 'status', 'missing',
           'download', 'pack', 'key', 'default', 'env', 'parent', 'follow', 'needs', 'without',
-          'downloads', 'covers', 'duplicates', 'kept', 'fps'}
-TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'downloads', 'covers', 'duplicates', 'kept', 'fps'}
+          'downloads', 'covers', 'duplicates', 'kept', 'fps', 'multiplayer'}
+TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'downloads', 'covers', 'duplicates', 'kept', 'fps',
+                 'multiplayer'}
 
 here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mods')
 problems, ids = [], {}
@@ -67,6 +68,8 @@ for name in sorted(os.listdir(here)):
         problems.append(f'{path}: "fps" is not {{"avg": 71.2, "low": 61.0, "base": 72.1, "chip": "...", "date": "..."}}')
     if 'default' in m and not isinstance(m['default'], bool):
         problems.append(f'{path}: "default" is not true or false')
+    if 'multiplayer' in m and m['multiplayer'] is not False:  # (left out of multiplayer unless the player allows it)
+        problems.append(f'{path}: "multiplayer" is false or not there')
     for k in ('link', 'link2'):
         if k in m and not m[k].startswith('https://'):
             problems.append(f'{path}: "{k}" is not an https:// link')

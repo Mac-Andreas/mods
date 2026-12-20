@@ -5,6 +5,7 @@
   "version": "v1.9.8",
   "added": "2026-12-04",
   "about": "Bullet holes by material, cracked car windows, reloading any time (R) and bullet casings.",
+  "multiplayer": false,
   "link": "https://libertycity.net/files/gta-san-andreas/246194-bulletworks-shooting-enhancements.html",
   "download": {
     "cache": "bulletworks",

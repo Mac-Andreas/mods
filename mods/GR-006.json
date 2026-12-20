@@ -4,6 +4,7 @@
   "author": "Game Scripter",
   "added": "2026-12-04",
   "about": "Sleeping at a save point passes the time.",
+  "multiplayer": false,
   "link": "https://libertycity.net/files/file131867.html",
   "download": {
     "cache": "cleo-sleep-to-save",

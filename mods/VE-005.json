@@ -14,7 +14,7 @@
   "key": "PackLocalDent",
   "covers": [
     "Vehicles dent where they are hit: fenders fold, doors and roofs bend",
-    "Bumpers bend, and the lights follow the dents",
+    "Bumpers bend and the lights follow the dents",
     "Windscreens and rear windows shatter in strong crashes"
   ],
   "kept": [

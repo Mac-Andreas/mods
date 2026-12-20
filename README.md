@@ -65,4 +65,5 @@ setting under it.
 | `fps` | Its frame rate measured alone over the essentials: `{"avg", "low", "base", "chip", "date"}` (frames a second: average, 1% low, the essentials alone in the same run; the Mac; the day). The Log tab shows the average beside the mod. |
 | `duplicates` | What of it a big pack has too, each `{"pack": "rosa", "text": "…"}`: the dropdown shows it left out (grey) while that pack is on, and back in (green) while it's off. |
 | `kept` | What it keeps of its own with the big packs on: lines in green in the dropdown. |
+| `multiplayer` | `false` for a mod that changes how the game plays: it is left out of multiplayer unless the player allows it with its Multiplayer button. Left out of the file for every other mod. |
 | `pack`, `key`, `default`, `env`, `parent`, `follow` | How MacAndreas installs it. Only for mods it has an install recipe for: leave them as they are. |
