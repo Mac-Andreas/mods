@@ -8,7 +8,7 @@ import sys
 PREFIXES = {'VT', 'IC', 'AU', 'CJ', 'VE', 'NP', 'WO', 'QL', 'GR', 'CE', 'AS'}
 FIELDS = {'id', 'title', 'author', 'version', 'added', 'about', 'link', 'link2', 'status', 'missing',
           'download', 'pack', 'key', 'default', 'env', 'parent', 'follow', 'needs', 'without',
-          'downloads', 'covers', 'duplicates', 'kept', 'fps', 'multiplayer'}
+          'downloads', 'covers', 'duplicates', 'kept', 'fps', 'multiplayer', 'licence'}
 TEXT = FIELDS - {'download', 'default', 'needs', 'without', 'downloads', 'covers', 'duplicates', 'kept', 'fps',
                  'multiplayer'}
 

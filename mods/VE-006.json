@@ -1,7 +1,8 @@
 {
   "id": "VE-006",
   "title": "Dynamic Glass Shattering",
-  "author": "Mostafa Mito",
+  "author": "Mito (Mostafa Mito)",
+  "licence": "none stated",
   "version": "v0.17",
   "added": "2026-12-04",
   "about": "Vehicle windows that crack and shatter where they are hit.",

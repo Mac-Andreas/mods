@@ -2,6 +2,7 @@
   "id": "GR-006",
   "title": "Sleep to Save",
   "author": "Game Scripter",
+  "licence": "none stated",
   "added": "2026-12-04",
   "about": "Sleeping at a save point passes the time.",
   "multiplayer": false,

@@ -52,6 +52,7 @@ setting under it.
 |---|---|
 | `id`, `title` | Required. |
 | `author`, `version`, `about` | Shown on the mod's row. |
+| `licence` | Its licence or terms, as its page or repository states them (`"MIT"`, `"GPL-3.0"`, `"none stated"`): shown in brackets after its author. |
 | `added` | The day it was added to the list (2026-12-05): the Mods tab's Oldest and Newest sorts. |
 | `link`, `link2` | Its download pages (Get on …, then Visit on … once downloaded). |
 | `status` | An orange line under the mod, for example "Being tested in the game." |

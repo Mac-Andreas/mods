@@ -1,7 +1,8 @@
 {
   "id": "QL-007",
   "title": "Lighthouse & Pyramid Fix",
-  "author": "Junior_Djjr",
+  "author": "Junior_Djjr; script separation: Ruben",
+  "licence": "none stated",
   "version": "v1.0.2",
   "added": "2026-12-04",
   "about": "Searchlights on the beach lighthouse and the pyramid; with Proper Fixes on, the lighthouse only.",

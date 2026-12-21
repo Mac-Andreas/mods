@@ -1,7 +1,8 @@
 {
   "id": "GR-005",
   "title": "Gang Rider",
-  "author": "A Geek (Um Geek)",
+  "author": "Um Geek",
+  "licence": "none stated",
   "added": "2026-12-04",
   "about": "Your gang rides in your car with you, more of them.",
   "multiplayer": false,

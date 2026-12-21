@@ -1,7 +1,8 @@
 {
   "id": "NP-005",
   "title": "Ragdoll Bullet Physics",
-  "author": "madleg; fix: sociopart; settings and missions fix: Junior_Djjr",
+  "author": "madleg; fix: sociopart, Crspy; settings and missions fix: Junior_Djjr",
+  "licence": "none stated",
   "added": "2026-12-04",
   "about": "People fall as bodies do when shot.",
   "multiplayer": false,

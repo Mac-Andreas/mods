@@ -1,7 +1,8 @@
 {
   "id": "VE-005",
   "title": "LocalDent",
-  "author": "benzodm",
+  "author": "benzodm (made with ChatGPT)",
+  "licence": "none stated",
   "version": "v0.7 hotfix 2",
   "added": "2026-12-04",
   "about": "Vehicles dent where they are hit: the body, hood and trunk, fenders, doors and roof.",
